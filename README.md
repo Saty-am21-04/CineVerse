@@ -4,6 +4,17 @@ A responsive movie search and discovery web application built with React, Vite, 
 
 **Live Demo:** [https://cineverse-vha5.onrender.com](https://cineverse-vha5.onrender.com)
 
+## Screenshots
+
+### Home & Movie Grid
+![CineVerse Home View](./docs/screenshots/home.png)
+
+### Live Autocomplete Search
+![CineVerse Autocomplete Suggestions](./docs/screenshots/autocomplete.png)
+
+### Movie Details Modal
+![CineVerse Movie Details Modal](./docs/screenshots/movie-modal.png)
+
 ## Features
 
 - **Instant Movie Search**: Search movies, series, and episodes with a responsive grid layout and a curated default view (`Batman`).
@@ -78,6 +89,8 @@ A responsive movie search and discovery web application built with React, Vite, 
 
 ```text
 cine-verse/
+├── docs/
+│   └── screenshots/          # README screenshots
 ├── public/
 │   ├── _redirects            # SPA fallback rule for static hosts (e.g. Netlify)
 │   └── favicon.svg           # App icon
